@@ -1,0 +1,22 @@
+[
+    {
+        "id": 1,
+        "name": "Main Building"
+    },
+    {
+        "id": 2,
+        "name": "Library Building"
+    },
+    {
+        "id": 3,
+        "name": "Substation Building"
+    },
+    {
+        "id": 4,
+        "name": "Ladies Hostel Building"
+    },
+    {
+        "id": 5,
+        "name": "New Building"
+    }
+]

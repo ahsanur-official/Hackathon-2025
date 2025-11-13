@@ -1,0 +1,92 @@
+[
+    {
+        "id": 1,
+        "name": "NB-406",
+        "center_id": 5
+    },
+    {
+        "id": 2,
+        "name": "NB-407",
+        "center_id": 5
+    },
+    {
+        "id": 3,
+        "name": "NB-408",
+        "center_id": 5
+    },
+    {
+        "id": 4,
+        "name": "NB-501",
+        "center_id": 5
+    },
+    {
+        "id": 5,
+        "name": "NB-502",
+        "center_id": 5
+    },
+    {
+        "id": 6,
+        "name": "NB-503",
+        "center_id": 5
+    },
+    {
+        "id": 7,
+        "name": "NB-504",
+        "center_id": 5
+    },
+    {
+        "id": 8,
+        "name": "LB-501",
+        "center_id": 2
+    },
+    {
+        "id": 9,
+        "name": "LB-502",
+        "center_id": 2
+    },
+    {
+        "id": 10,
+        "name": "LB-503",
+        "center_id": 2
+    },
+    {
+        "id": 11,
+        "name": "LH-101",
+        "center_id": 4
+    },
+    {
+        "id": 12,
+        "name": "LH-102",
+        "center_id": 4
+    },
+    {
+        "id": 13,
+        "name": "SS-301",
+        "center_id": 3
+    },
+    {
+        "id": 14,
+        "name": "SS-302",
+        "center_id": 3
+    },
+    {
+        "id": 15,
+        "name": "M-205",
+        "center_id": 1
+    },
+    {
+        "id": 16,
+        "name": "M-305",
+        "center_id": 1
+    },
+    {
+        "id": 17,
+        "name": "M-501",
+        "center_id": 1
+    },
+    {
+        "id": 18,
+        "name": "M-502",
+        "center_id": 1
+    }
+]

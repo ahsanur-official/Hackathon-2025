@@ -1,0 +1,151 @@
+{% extends "admin_base.html" %}
+
+{% block content %}
+<div class="container-fluid">
+    <h2 class="mb-4 fw-600">Incident Review & Reporting</h2>
+
+    <!-- Filter Section -->
+    <div class="card shadow-sm mb-4">
+        <div class="card-body p-4">
+            <!-- নতুন: col-12 যোগ করা হয়েছে -->
+            <form class="row g-3 align-items-end" method="GET" action="{{ url_for('admin_review') }}">
+                <div class="col-12 col-md-5">
+                    <label for="incident_type" class="form-label">Incident Type</label>
+                    <select class="form-select" name="incident_type" id="incident_type">
+                        <option value="">All Types</option>
+                        {% for type in alert_types %}
+                        <option value="{{ type }}" {% if request.args.get('incident_type') == type %}selected{% endif %}>
+                            {{ type.split(': ')[-1] }} 
+                        </option>
+                        {% endfor %}
+                    </select>
+                </div>
+                <div class="col-12 col-md-5">
+                    <label for="sort_by" class="form-label">Sort By</label>
+                    <select class="form-select" name="sort_by" id="sort_by">
+                        <option value="newest" {% if request.args.get('sort_by', 'newest') == 'newest' %}selected{% endif %}>Newest First</option>
+                        <option value="oldest" {% if request.args.get('sort_by') == 'oldest' %}selected{% endif %}>Oldest First</option>
+                    </select>
+                </div>
+                <div class="col-12 col-md-2">
+                    <button type="submit" class="btn btn-primary w-100">Filter</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Alerts Table -->
+    <div class="card shadow-sm">
+        <div class="card-header">
+            <strong><i class="bi bi-list-task"></i> Found {{ alerts|length }} Incidents</strong>
+        </div>
+        <div class="card-body p-0">
+            <!-- নতুন: টেবিল রেসপন্সিভ র‍্যাপার -->
+            <div class="table-responsive">
+                <table class="table table-hover align-middle mb-0" style="min-width: 700px;"> <!-- নূন্যতম প্রস্থ সেট করা -->
+                    <thead class="table-light">
+                        <tr class="text-uppercase small">
+                            <th scope="col" class="py-3 px-4">Time & Date</th>
+                            <th scope="col" class="py-3 px-4">Room (Name & ID)</th> 
+                            <th scope="col" class="py-3 px-4">Incident Type</th>
+                            <th scope="col" class="py-3 px-4">Evidence</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% if not alerts %}
+                        <tr>
+                            <td colspan="4" class="text-center text-muted p-5">
+                                <h5>No incidents found.</h5>
+                            </td>
+                        </tr>
+                        {% endif %}
+                        {% for alert in alerts %}
+                        <tr>
+                            <td class="px-4">{{ alert.time }}</td>
+                            <td class="px-4">
+                                <span class="badge bg-dark-subtle text-dark-emphasis rounded-pill">
+                                    {{ alert.room_name }} (ID: {{ alert.room_id }})
+                                </span>
+                            </td> 
+                            <td class="px-4">
+                                {% if 'Critical' in alert.type %}
+                                    <span class="badge bg-danger-subtle text-danger-emphasis rounded-pill">
+                                        <i class="bi bi-exclamation-circle-fill me-1"></i>
+                                        {{ alert.type.split(': ')[-1] }}
+                                    </span>
+                                {% else %}
+                                    <span class="badge bg-warning-subtle text-warning-emphasis rounded-pill">
+                                        <i class="bi bi-eye-fill me-1"></i>
+                                        {{ alert.type.split(': ')[-1] }}
+                                    </span>
+                                {% endif %}
+                            </td>
+                            <td class="px-4">
+                                <button class="btn btn-sm btn-outline-primary me-1" data-bs-toggle="modal" data-bs-target="#detailsModal{{ loop.index }}">
+                                    <i class="bi bi-file-text-fill"></i> Details
+                                </button>
+                                {% if alert.video_clip_path %}
+                                <button class="btn btn-sm btn-outline-danger" data-bs-toggle="modal" data-bs-target="#vidModal{{ loop.index }}">
+                                    <i class="bi bi-play-circle-fill"></i> Play Clip
+                                </button>
+                                
+                                <!-- Video Clip Modal -->
+                                <div class="modal fade" id="vidModal{{ loop.index }}" tabindex="-1">
+                                    <div class="modal-dialog modal-dialog-centered modal-lg">
+                                        <div class="modal-content rounded-3">
+                                            <div class="modal-header border-0">
+                                                <h5 class="modal-title">Evidence: {{ alert.type.split(': ')[-1] }}</h5>
+                                                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                                            </div>
+                                            <div class="modal-body text-center p-2">
+                                                <video width="100%" controls autoplay muted loop>
+                                                    <source src="{{ url_for('get_clip', filename=alert.video_clip_path) }}" type="video/webm">
+                                                    Your browser does not support the video tag.
+                                                </video>
+                                                <p class="mt-2 text-muted">{{ alert.time }} | {{ alert.room_name }} (ID: {{ alert.room_id }})</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                {% else %}
+                                <span class="text-muted small">No Clip</span>
+                                {% endif %}
+
+                                <!-- Details Modal -->
+                                <div class="modal fade" id="detailsModal{{ loop.index }}" tabindex="-1">
+                                    <div class="modal-dialog modal-dialog-centered">
+                                        <div class="modal-content rounded-3">
+                                            <div class="modal-header border-0">
+                                                <h5 class="modal-title"><i class="bi bi-file-text-fill"></i> Incident Details</h5>
+                                                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                                            </div>
+                                            <div class="modal-body pt-0">
+                                                <ul class="list-group list-group-flush">
+                                                    <li class="list-group-item"><strong>Time:</strong> {{ alert.time }}</li>
+                                                    <li class="list-group-item"><strong>Room:</strong> {{ alert.room_name }} (ID: {{ alert.room_id }})</li>
+                                                    <li class="list-group-item"><strong>Incident:</strong> {{ alert.type }}</li>
+                                                    <li class="list-group-item">
+                                                        <strong>Explanation:</strong>
+                                                        {% if 'Looking DOWN' in alert.type %}
+                                                            Detected looking down for over 3s (potential phone/notes).
+                                                        {% elif 'Looking LEFT' in alert.type or 'Looking RIGHT' in alert.type %}
+                                                            Detected looking sideways for over 3s (potential communication).
+                                                        {% elif 'Face Not Visible' in alert.type %}
+                                                            Face not detected for over 3s (student missing or hiding).
+                                                        {% endif %}
+                                                    </li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

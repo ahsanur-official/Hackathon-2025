@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- নতুন: ভিউপোর্ট ট্যাগ -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proctoring Admin</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        body { 
+            background-color: #f8f9fa; 
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        /* নতুন: মোবাইল নেভিগেশন */
+        .mobile-header {
+            background-color: #111827;
+            color: white;
+            padding: 0.75rem 1rem;
+        }
+        .mobile-header .navbar-brand {
+            font-weight: 600;
+        }
+        .mobile-header .navbar-toggler {
+            border: none;
+            color: rgba(255,255,255,0.7);
+        }
+        
+        /* ডেস্কটপ সাইডবার (মোবাইলে হাইড) */
+        .sidebar {
+            position: fixed; top: 0; left: 0; bottom: 0; z-index: 100;
+            width: 260px;
+            background-color: #111827; 
+            color: #e5e7eb;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .sidebar .navbar-brand {
+            padding: 1.5rem 1.25rem;
+            font-weight: 600;
+            font-size: 1.5rem;
+            color: #fff;
+            display: flex;
+            align-items: center;
+        }
+        .sidebar .navbar-brand .bi {
+            font-size: 2rem;
+            margin-right: 0.75rem;
+            color: #3b82f6; 
+        }
+        .sidebar .nav-link {
+            font-weight: 500;
+            color: #d1d5db; 
+            padding: 0.75rem 1.25rem;
+            margin: 0 1rem 0.25rem 1rem;
+            border-radius: 0.5rem;
+            transition: all 0.2s ease-in-out;
+        }
+        .sidebar .nav-link .bi {
+            margin-right: 1rem;
+            font-size: 1.1rem;
+        }
+        .sidebar .nav-link:hover {
+            color: #ffffff;
+            background-color: #1f2937; 
+        }
+        .sidebar .nav-link.active {
+            color: #ffffff;
+            font-weight: 600;
+            background-color: #3b82f6; 
+        }
+        .sidebar-footer {
+            position: absolute;
+            bottom: 0;
+            width: 100%;
+            padding: 1.5rem 1.25rem;
+            border-top: 1px solid #374151; 
+        }
+        .sidebar-footer .btn-outline-danger {
+            border-color: #4b5563;
+            color: #d1d5db;
+        }
+        .sidebar-footer .btn-outline-danger:hover {
+            background-color: #d9534f;
+            color: #fff;
+            border-color: #d9534f;
+        }
+
+        /* কন্টেন্ট এরিয়া */
+        .main-content {
+            padding: 1.5rem;
+        }
+
+        /* নতুন: ডেস্কটপের জন্য মার্জিন */
+        @media (min-width: 992px) {
+            .main-content {
+                margin-left: 260px;
+            }
+        }
+
+        .card {
+            border: none;
+            border-radius: 0.75rem;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+        }
+        .card-header {
+            background-color: #fff;
+            border-bottom: 1px solid #e5e7eb;
+            font-weight: 600;
+            padding: 1rem 1.25rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- নতুন: মোবাইল টগলার (শুধু মোবাইলে দেখা যাবে) -->
+    <nav class="mobile-header d-lg-none sticky-top">
+        <div class="container-fluid d-flex justify-content-between align-items-center">
+            <span class="navbar-brand mb-0 h1 fs-5">Proctor AI</span>
+            <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileSidebar" aria-controls="mobileSidebar">
+                <i class="bi bi-list fs-1"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- নতুন: মোবাইল অফ-ক্যানভাস সাইডবার (শুধু মোবাইলে কাজ করবে) -->
+    <div class="offcanvas offcanvas-start bg-dark text-white d-lg-none" tabindex="-1" id="mobileSidebar" aria-labelledby="sidebarLabel">
+        <div class="offcanvas-header border-bottom border-secondary">
+            <h5 class="offcanvas-title" id="sidebarLabel">
+                <i class="bi bi-shield-lock-fill text-primary"></i> Admin Panel
+            </h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body d-flex flex-column p-0">
+            <ul class="nav flex-column mt-3">
+                <!-- নেভিগেশন লিঙ্কগুলো কপি করা -->
+                <li class="nav-item">
+                    <a class="nav-link {% if request.path == url_for('admin_dashboard') %}active{% endif %}" href="{{ url_for('admin_dashboard') }}">
+                        <i class="bi bi-grid-fill"></i> Dashboard
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link {% if request.path == url_for('admin_review') %}active{% endif %}" href="{{ url_for('admin_review') }}">
+                        <i class="bi bi-camera-reels-fill"></i> Incident Review
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link {% if request.path == url_for('admin_manage_rooms') %}active{% endif %}" href="{{ url_for('admin_manage_rooms') }}">
+                        <i class="bi bi-door-open-fill"></i> Manage Rooms
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link {% if request.path == url_for('admin_manage_centers') %}active{% endif %}" href="{{ url_for('admin_manage_centers') }}">
+                        <i class="bi bi-building-fill"></i> Manage Centers
+                    </a>
+                </li>
+            </ul>
+            <!-- ফুটার কপি করা -->
+            <div class="mt-auto">
+                <div class="sidebar-footer">
+                    <div class="small mb-2">Logged in as: <strong>{{ current_user.username }}</strong></div>
+                    <a href="{{ url_for('logout') }}" class="btn btn-outline-danger btn-sm w-100 mb-2">
+                        <i class="bi bi-box-arrow-left"></i> Logout
+                    </a>
+                    <a href="/" class="btn btn-outline-secondary btn-sm w-100">
+                        <i class="bi bi-eye-fill"></i> Back to Live View
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ডেস্কটপ সাইডবার (শুধু ডেস্কটপে দেখা যাবে) -->
+    <nav class="sidebar d-none d-lg-block">
+        <div>
+            <a class="navbar-brand" href="{{ url_for('admin_dashboard') }}">
+                <i class="bi bi-shield-lock-fill"></i>
+                <span>Proctor AI</span>
+            </a>
+            <ul class="nav flex-column mt-3">
+                <li class="nav-item">
+                    <a class="nav-link {% if request.path == url_for('admin_dashboard') %}active{% endif %}" href="{{ url_for('admin_dashboard') }}">
+                        <i class="bi bi-grid-fill"></i> Dashboard
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link {% if request.path == url_for('admin_review') %}active{% endif %}" href="{{ url_for('admin_review') }}">
+                        <i class="bi bi-camera-reels-fill"></i> Incident Review
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link {% if request.path == url_for('admin_manage_rooms') %}active{% endif %}" href="{{ url_for('admin_manage_rooms') }}">
+                        <i class="bi bi-door-open-fill"></i> Manage Rooms
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link {% if request.path == url_for('admin_manage_centers') %}active{% endif %}" href="{{ url_for('admin_manage_centers') }}">
+                        <i class="bi bi-building-fill"></i> Manage Centers
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+        <div class="sidebar-footer">
+            <div class="text-muted small">Logged in as: <strong>{{ current_user.username }}</strong></div>
+            <a href="{{ url_for('logout') }}" class="btn btn-outline-danger btn-sm w-100 mb-2">
+                <i class="bi bi-box-arrow-left"></i> Logout
+            </a>
+            <a href="/" class="btn btn-outline-secondary btn-sm w-100">
+                <i class="bi bi-eye-fill"></i> Back to Live View
+            </a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                <div class="container-fluid">
+                {% for category, message in messages %}
+                    <div class="alert alert-{{ category }} alert-dismissible fade show" role="alert">
+                        {{ message }}
+                        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                    </div>
+                {% endfor %}
+                </div>
+            {% endif %}
+        {% endwith %}
+        
+        {% block content %}{% endblock %}
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    {% block scripts %}{% endblock %}
+</body>
+</html>

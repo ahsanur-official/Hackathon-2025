@@ -1,0 +1,720 @@
+[
+    {
+        "label": "cv2",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "cv2",
+        "description": "cv2",
+        "detail": "cv2",
+        "documentation": {}
+    },
+    {
+        "label": "mediapipe",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "mediapipe",
+        "description": "mediapipe",
+        "detail": "mediapipe",
+        "documentation": {}
+    },
+    {
+        "label": "time",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "time",
+        "description": "time",
+        "detail": "time",
+        "documentation": {}
+    },
+    {
+        "label": "requests",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "requests",
+        "description": "requests",
+        "detail": "requests",
+        "documentation": {}
+    },
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "threading",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "threading",
+        "description": "threading",
+        "detail": "threading",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "datetime",
+        "description": "datetime",
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "Flask",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "render_template",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "request",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "jsonify",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "redirect",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "url_for",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "send_from_directory",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "flash",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "SocketIO",
+        "importPath": "flask_socketio",
+        "description": "flask_socketio",
+        "isExtraImport": true,
+        "detail": "flask_socketio",
+        "documentation": {}
+    },
+    {
+        "label": "emit",
+        "importPath": "flask_socketio",
+        "description": "flask_socketio",
+        "isExtraImport": true,
+        "detail": "flask_socketio",
+        "documentation": {}
+    },
+    {
+        "label": "join_room",
+        "importPath": "flask_socketio",
+        "description": "flask_socketio",
+        "isExtraImport": true,
+        "detail": "flask_socketio",
+        "documentation": {}
+    },
+    {
+        "label": "leave_room",
+        "importPath": "flask_socketio",
+        "description": "flask_socketio",
+        "isExtraImport": true,
+        "detail": "flask_socketio",
+        "documentation": {}
+    },
+    {
+        "label": "LoginManager",
+        "importPath": "flask_login",
+        "description": "flask_login",
+        "isExtraImport": true,
+        "detail": "flask_login",
+        "documentation": {}
+    },
+    {
+        "label": "UserMixin",
+        "importPath": "flask_login",
+        "description": "flask_login",
+        "isExtraImport": true,
+        "detail": "flask_login",
+        "documentation": {}
+    },
+    {
+        "label": "login_user",
+        "importPath": "flask_login",
+        "description": "flask_login",
+        "isExtraImport": true,
+        "detail": "flask_login",
+        "documentation": {}
+    },
+    {
+        "label": "login_required",
+        "importPath": "flask_login",
+        "description": "flask_login",
+        "isExtraImport": true,
+        "detail": "flask_login",
+        "documentation": {}
+    },
+    {
+        "label": "logout_user",
+        "importPath": "flask_login",
+        "description": "flask_login",
+        "isExtraImport": true,
+        "detail": "flask_login",
+        "documentation": {}
+    },
+    {
+        "label": "current_user",
+        "importPath": "flask_login",
+        "description": "flask_login",
+        "isExtraImport": true,
+        "detail": "flask_login",
+        "documentation": {}
+    },
+    {
+        "label": "generate_password_hash",
+        "importPath": "werkzeug.security",
+        "description": "werkzeug.security",
+        "isExtraImport": true,
+        "detail": "werkzeug.security",
+        "documentation": {}
+    },
+    {
+        "label": "check_password_hash",
+        "importPath": "werkzeug.security",
+        "description": "werkzeug.security",
+        "isExtraImport": true,
+        "detail": "werkzeug.security",
+        "documentation": {}
+    },
+    {
+        "label": "json",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "json",
+        "description": "json",
+        "detail": "json",
+        "documentation": {}
+    },
+    {
+        "label": "start_recording",
+        "kind": 2,
+        "importPath": "camera_monitor",
+        "description": "camera_monitor",
+        "peekOfCode": "def start_recording(state):\n    global is_recording, video_out, current_clip_name, current_recording_state, last_alert_time\n    # যদি একই ইভেন্ট এরইমধ্যে রেকর্ড হতে থাকে, তবে নতুন করে শুরু করার দরকার নেই\n    if is_recording and current_recording_state == state:\n        return\n    print(f\"--- 3-second threshold reached for {state}. Starting recording... ---\")\n    is_recording = True\n    current_recording_state = state\n    timestamp_str = datetime.datetime.now().strftime(\"%Y%m%d_%H%M%S\")\n    alert_type_simple = state.split(': ')[-1].split(' ')[0]",
+        "detail": "camera_monitor",
+        "documentation": {}
+    },
+    {
+        "label": "stop_recording",
+        "kind": 2,
+        "importPath": "camera_monitor",
+        "description": "camera_monitor",
+        "peekOfCode": "def stop_recording():\n    global is_recording, video_out, current_recording_state\n    if not is_recording: return\n    print(f\"--- Incident '{current_recording_state}' ended. Stopping recording. ---\")\n    print(f\"✅ Evidence Saved: {current_clip_name}\")\n    is_recording = False\n    if video_out:\n        video_out.release()\n    video_out = None\n    current_recording_state = None",
+        "detail": "camera_monitor",
+        "documentation": {}
+    },
+    {
+        "label": "ROOM_ID",
+        "kind": 5,
+        "importPath": "camera_monitor",
+        "description": "camera_monitor",
+        "peekOfCode": "ROOM_ID = 1  # এই ক্যামেরাটি রুম ১-এর জন্য।\nSERVER_URL = \"http://127.0.0.1:5000/alert\"\nCLIP_FOLDER = \"video clips\"\nHOLD_TIME_THRESHOLD = 3.0 # ৩ সেকেন্ড রুল\nFPS = 20.0 # ভিডিও ফ্রেম রেট\nif not os.path.exists(CLIP_FOLDER):\n    os.makedirs(CLIP_FOLDER)\n# MediaPipe ফেস মেশ সেটআপ\nmp_face_mesh = mp.solutions.face_mesh\nface_mesh = mp_face_mesh.FaceMesh(",
+        "detail": "camera_monitor",
+        "documentation": {}
+    },
+    {
+        "label": "SERVER_URL",
+        "kind": 5,
+        "importPath": "camera_monitor",
+        "description": "camera_monitor",
+        "peekOfCode": "SERVER_URL = \"http://127.0.0.1:5000/alert\"\nCLIP_FOLDER = \"video clips\"\nHOLD_TIME_THRESHOLD = 3.0 # ৩ সেকেন্ড রুল\nFPS = 20.0 # ভিডিও ফ্রেম রেট\nif not os.path.exists(CLIP_FOLDER):\n    os.makedirs(CLIP_FOLDER)\n# MediaPipe ফেস মেশ সেটআপ\nmp_face_mesh = mp.solutions.face_mesh\nface_mesh = mp_face_mesh.FaceMesh(\n    max_num_faces=5, ",
+        "detail": "camera_monitor",
+        "documentation": {}
+    },
+    {
+        "label": "CLIP_FOLDER",
+        "kind": 5,
+        "importPath": "camera_monitor",
+        "description": "camera_monitor",
+        "peekOfCode": "CLIP_FOLDER = \"video clips\"\nHOLD_TIME_THRESHOLD = 3.0 # ৩ সেকেন্ড রুল\nFPS = 20.0 # ভিডিও ফ্রেম রেট\nif not os.path.exists(CLIP_FOLDER):\n    os.makedirs(CLIP_FOLDER)\n# MediaPipe ফেস মেশ সেটআপ\nmp_face_mesh = mp.solutions.face_mesh\nface_mesh = mp_face_mesh.FaceMesh(\n    max_num_faces=5, \n    min_detection_confidence=0.5, ",
+        "detail": "camera_monitor",
+        "documentation": {}
+    },
+    {
+        "label": "HOLD_TIME_THRESHOLD",
+        "kind": 5,
+        "importPath": "camera_monitor",
+        "description": "camera_monitor",
+        "peekOfCode": "HOLD_TIME_THRESHOLD = 3.0 # ৩ সেকেন্ড রুল\nFPS = 20.0 # ভিডিও ফ্রেম রেট\nif not os.path.exists(CLIP_FOLDER):\n    os.makedirs(CLIP_FOLDER)\n# MediaPipe ফেস মেশ সেটআপ\nmp_face_mesh = mp.solutions.face_mesh\nface_mesh = mp_face_mesh.FaceMesh(\n    max_num_faces=5, \n    min_detection_confidence=0.5, \n    min_tracking_confidence=0.5)",
+        "detail": "camera_monitor",
+        "documentation": {}
+    },
+    {
+        "label": "FPS",
+        "kind": 5,
+        "importPath": "camera_monitor",
+        "description": "camera_monitor",
+        "peekOfCode": "FPS = 20.0 # ভিডিও ফ্রেম রেট\nif not os.path.exists(CLIP_FOLDER):\n    os.makedirs(CLIP_FOLDER)\n# MediaPipe ফেস মেশ সেটআপ\nmp_face_mesh = mp.solutions.face_mesh\nface_mesh = mp_face_mesh.FaceMesh(\n    max_num_faces=5, \n    min_detection_confidence=0.5, \n    min_tracking_confidence=0.5)\n# --- ক্যামেরা খোলার চেষ্টা ---",
+        "detail": "camera_monitor",
+        "documentation": {}
+    },
+    {
+        "label": "mp_face_mesh",
+        "kind": 5,
+        "importPath": "camera_monitor",
+        "description": "camera_monitor",
+        "peekOfCode": "mp_face_mesh = mp.solutions.face_mesh\nface_mesh = mp_face_mesh.FaceMesh(\n    max_num_faces=5, \n    min_detection_confidence=0.5, \n    min_tracking_confidence=0.5)\n# --- ক্যামেরা খোলার চেষ্টা ---\nprint(\"Trying to open camera...\")\ncap = cv2.VideoCapture(0) \nif not cap.isOpened():\n    print(\"Camera index 0 failed. Trying index 1...\")",
+        "detail": "camera_monitor",
+        "documentation": {}
+    },
+    {
+        "label": "face_mesh",
+        "kind": 5,
+        "importPath": "camera_monitor",
+        "description": "camera_monitor",
+        "peekOfCode": "face_mesh = mp_face_mesh.FaceMesh(\n    max_num_faces=5, \n    min_detection_confidence=0.5, \n    min_tracking_confidence=0.5)\n# --- ক্যামেরা খোলার চেষ্টা ---\nprint(\"Trying to open camera...\")\ncap = cv2.VideoCapture(0) \nif not cap.isOpened():\n    print(\"Camera index 0 failed. Trying index 1...\")\n    cap = cv2.VideoCapture(1) ",
+        "detail": "camera_monitor",
+        "documentation": {}
+    },
+    {
+        "label": "cap",
+        "kind": 5,
+        "importPath": "camera_monitor",
+        "description": "camera_monitor",
+        "peekOfCode": "cap = cv2.VideoCapture(0) \nif not cap.isOpened():\n    print(\"Camera index 0 failed. Trying index 1...\")\n    cap = cv2.VideoCapture(1) \n    if not cap.isOpened():\n        print(\"Error: Could not open any camera.\")\n        exit()\ncap.set(cv2.CAP_PROP_FPS, FPS)\nprint(\"Camera opened successfully.\")\n# --- নতুন: রেকর্ডিং স্টেট ভেরিয়েবল ---",
+        "detail": "camera_monitor",
+        "documentation": {}
+    },
+    {
+        "label": "is_recording",
+        "kind": 5,
+        "importPath": "camera_monitor",
+        "description": "camera_monitor",
+        "peekOfCode": "is_recording = False\nvideo_out = None\ncurrent_clip_name = None\ncurrent_recording_state = None # কী রেকর্ড হচ্ছে? (e.g., \"Looking LEFT\")\n# --- ডিটেকশন স্টেট ভেরিয়েবল ---\nsuspicious_start_time = None\ncurrent_suspicious_state = None # AI কী দেখছে? (e.g., \"Looking LEFT\")\nlast_alert_time = 0\n# --- নতুন: রেকর্ডিং শুরু করার ফাংশন ---\ndef start_recording(state):",
+        "detail": "camera_monitor",
+        "documentation": {}
+    },
+    {
+        "label": "video_out",
+        "kind": 5,
+        "importPath": "camera_monitor",
+        "description": "camera_monitor",
+        "peekOfCode": "video_out = None\ncurrent_clip_name = None\ncurrent_recording_state = None # কী রেকর্ড হচ্ছে? (e.g., \"Looking LEFT\")\n# --- ডিটেকশন স্টেট ভেরিয়েবল ---\nsuspicious_start_time = None\ncurrent_suspicious_state = None # AI কী দেখছে? (e.g., \"Looking LEFT\")\nlast_alert_time = 0\n# --- নতুন: রেকর্ডিং শুরু করার ফাংশন ---\ndef start_recording(state):\n    global is_recording, video_out, current_clip_name, current_recording_state, last_alert_time",
+        "detail": "camera_monitor",
+        "documentation": {}
+    },
+    {
+        "label": "current_clip_name",
+        "kind": 5,
+        "importPath": "camera_monitor",
+        "description": "camera_monitor",
+        "peekOfCode": "current_clip_name = None\ncurrent_recording_state = None # কী রেকর্ড হচ্ছে? (e.g., \"Looking LEFT\")\n# --- ডিটেকশন স্টেট ভেরিয়েবল ---\nsuspicious_start_time = None\ncurrent_suspicious_state = None # AI কী দেখছে? (e.g., \"Looking LEFT\")\nlast_alert_time = 0\n# --- নতুন: রেকর্ডিং শুরু করার ফাংশন ---\ndef start_recording(state):\n    global is_recording, video_out, current_clip_name, current_recording_state, last_alert_time\n    # যদি একই ইভেন্ট এরইমধ্যে রেকর্ড হতে থাকে, তবে নতুন করে শুরু করার দরকার নেই",
+        "detail": "camera_monitor",
+        "documentation": {}
+    },
+    {
+        "label": "current_recording_state",
+        "kind": 5,
+        "importPath": "camera_monitor",
+        "description": "camera_monitor",
+        "peekOfCode": "current_recording_state = None # কী রেকর্ড হচ্ছে? (e.g., \"Looking LEFT\")\n# --- ডিটেকশন স্টেট ভেরিয়েবল ---\nsuspicious_start_time = None\ncurrent_suspicious_state = None # AI কী দেখছে? (e.g., \"Looking LEFT\")\nlast_alert_time = 0\n# --- নতুন: রেকর্ডিং শুরু করার ফাংশন ---\ndef start_recording(state):\n    global is_recording, video_out, current_clip_name, current_recording_state, last_alert_time\n    # যদি একই ইভেন্ট এরইমধ্যে রেকর্ড হতে থাকে, তবে নতুন করে শুরু করার দরকার নেই\n    if is_recording and current_recording_state == state:",
+        "detail": "camera_monitor",
+        "documentation": {}
+    },
+    {
+        "label": "suspicious_start_time",
+        "kind": 5,
+        "importPath": "camera_monitor",
+        "description": "camera_monitor",
+        "peekOfCode": "suspicious_start_time = None\ncurrent_suspicious_state = None # AI কী দেখছে? (e.g., \"Looking LEFT\")\nlast_alert_time = 0\n# --- নতুন: রেকর্ডিং শুরু করার ফাংশন ---\ndef start_recording(state):\n    global is_recording, video_out, current_clip_name, current_recording_state, last_alert_time\n    # যদি একই ইভেন্ট এরইমধ্যে রেকর্ড হতে থাকে, তবে নতুন করে শুরু করার দরকার নেই\n    if is_recording and current_recording_state == state:\n        return\n    print(f\"--- 3-second threshold reached for {state}. Starting recording... ---\")",
+        "detail": "camera_monitor",
+        "documentation": {}
+    },
+    {
+        "label": "current_suspicious_state",
+        "kind": 5,
+        "importPath": "camera_monitor",
+        "description": "camera_monitor",
+        "peekOfCode": "current_suspicious_state = None # AI কী দেখছে? (e.g., \"Looking LEFT\")\nlast_alert_time = 0\n# --- নতুন: রেকর্ডিং শুরু করার ফাংশন ---\ndef start_recording(state):\n    global is_recording, video_out, current_clip_name, current_recording_state, last_alert_time\n    # যদি একই ইভেন্ট এরইমধ্যে রেকর্ড হতে থাকে, তবে নতুন করে শুরু করার দরকার নেই\n    if is_recording and current_recording_state == state:\n        return\n    print(f\"--- 3-second threshold reached for {state}. Starting recording... ---\")\n    is_recording = True",
+        "detail": "camera_monitor",
+        "documentation": {}
+    },
+    {
+        "label": "last_alert_time",
+        "kind": 5,
+        "importPath": "camera_monitor",
+        "description": "camera_monitor",
+        "peekOfCode": "last_alert_time = 0\n# --- নতুন: রেকর্ডিং শুরু করার ফাংশন ---\ndef start_recording(state):\n    global is_recording, video_out, current_clip_name, current_recording_state, last_alert_time\n    # যদি একই ইভেন্ট এরইমধ্যে রেকর্ড হতে থাকে, তবে নতুন করে শুরু করার দরকার নেই\n    if is_recording and current_recording_state == state:\n        return\n    print(f\"--- 3-second threshold reached for {state}. Starting recording... ---\")\n    is_recording = True\n    current_recording_state = state",
+        "detail": "camera_monitor",
+        "documentation": {}
+    },
+    {
+        "label": "User",
+        "kind": 6,
+        "importPath": "server",
+        "description": "server",
+        "peekOfCode": "class User(UserMixin):\n    def __init__(self, id, username, password_hash):\n        self.id = id\n        self.username = username\n        self.password_hash = password_hash\n@login_manager.user_loader\ndef load_user(user_id):\n    users = load_data(USERS_FILE, [])\n    user_data = next((u for u in users if u['id'] == user_id), None)\n    if user_data:",
+        "detail": "server",
+        "documentation": {}
+    },
+    {
+        "label": "load_data",
+        "kind": 2,
+        "importPath": "server",
+        "description": "server",
+        "peekOfCode": "def load_data(filename, default_data=None):\n    if not os.path.exists(filename):\n        if default_data is None: default_data = []\n        save_data(filename, default_data)\n        return default_data\n    try:\n        with open(filename, 'r', encoding='utf-8') as f:\n            content = f.read()\n            return json.loads(content) if content else (default_data or [])\n    except:",
+        "detail": "server",
+        "documentation": {}
+    },
+    {
+        "label": "save_data",
+        "kind": 2,
+        "importPath": "server",
+        "description": "server",
+        "peekOfCode": "def save_data(filename, data):\n    with open(filename, 'w', encoding='utf-8') as f:\n        json.dump(data, f, indent=4, ensure_ascii=False)\n# --- ইউজার ক্লাস ---\nclass User(UserMixin):\n    def __init__(self, id, username, password_hash):\n        self.id = id\n        self.username = username\n        self.password_hash = password_hash\n@login_manager.user_loader",
+        "detail": "server",
+        "documentation": {}
+    },
+    {
+        "label": "load_user",
+        "kind": 2,
+        "importPath": "server",
+        "description": "server",
+        "peekOfCode": "def load_user(user_id):\n    users = load_data(USERS_FILE, [])\n    user_data = next((u for u in users if u['id'] == user_id), None)\n    if user_data:\n        return User(user_data['id'], user_data['username'], user_data['password_hash'])\n    return None\nusers = load_data(USERS_FILE, [])\nif not any(u['username'] == 'admin' for u in users):\n    default_admin = {\"id\": \"1\", \"username\": \"admin\", \"password_hash\": generate_password_hash(\"password123\")}\n    users.append(default_admin)",
+        "detail": "server",
+        "documentation": {}
+    },
+    {
+        "label": "invigilator_dashboard",
+        "kind": 2,
+        "importPath": "server",
+        "description": "server",
+        "peekOfCode": "def invigilator_dashboard():\n    return render_template('dashboard.html')\n@app.route('/get_centers')\ndef get_centers():\n    centers = load_data(CENTERS_FILE, DEFAULT_CENTERS)\n    return jsonify(centers)\n@app.route('/get_rooms/<int:center_id>')\ndef get_rooms(center_id):\n    rooms = load_data(ROOMS_FILE, DEFAULT_ROOMS)\n    center_rooms = [r for r in rooms if r['center_id'] == center_id]",
+        "detail": "server",
+        "documentation": {}
+    },
+    {
+        "label": "get_centers",
+        "kind": 2,
+        "importPath": "server",
+        "description": "server",
+        "peekOfCode": "def get_centers():\n    centers = load_data(CENTERS_FILE, DEFAULT_CENTERS)\n    return jsonify(centers)\n@app.route('/get_rooms/<int:center_id>')\ndef get_rooms(center_id):\n    rooms = load_data(ROOMS_FILE, DEFAULT_ROOMS)\n    center_rooms = [r for r in rooms if r['center_id'] == center_id]\n    return jsonify(center_rooms)\n# --- SocketIO ইভেন্টস ---\n@socketio.on('join_room')",
+        "detail": "server",
+        "documentation": {}
+    },
+    {
+        "label": "get_rooms",
+        "kind": 2,
+        "importPath": "server",
+        "description": "server",
+        "peekOfCode": "def get_rooms(center_id):\n    rooms = load_data(ROOMS_FILE, DEFAULT_ROOMS)\n    center_rooms = [r for r in rooms if r['center_id'] == center_id]\n    return jsonify(center_rooms)\n# --- SocketIO ইভেন্টস ---\n@socketio.on('join_room')\ndef on_join(data):\n    room_id_str = f\"room_{data['room']}\"\n    join_room(room_id_str)\n    MONITORING_STATE[room_id_str] = True",
+        "detail": "server",
+        "documentation": {}
+    },
+    {
+        "label": "on_join",
+        "kind": 2,
+        "importPath": "server",
+        "description": "server",
+        "peekOfCode": "def on_join(data):\n    room_id_str = f\"room_{data['room']}\"\n    join_room(room_id_str)\n    MONITORING_STATE[room_id_str] = True\n    print(f'Joined {room_id_str}. Monitoring ON.')\n    emit('monitoring_status', {'status': 'ON'}, to=room_id_str)\n@socketio.on('leave_room')\ndef on_leave(data):\n    room_id_str = f\"room_{data['room']}\"\n    leave_room(room_id_str)",
+        "detail": "server",
+        "documentation": {}
+    },
+    {
+        "label": "on_leave",
+        "kind": 2,
+        "importPath": "server",
+        "description": "server",
+        "peekOfCode": "def on_leave(data):\n    room_id_str = f\"room_{data['room']}\"\n    leave_room(room_id_str)\n@socketio.on('toggle_monitoring')\ndef on_toggle_monitoring(data):\n    room_id_str = f\"room_{data['room_id']}\"\n    state = data['state'] \n    MONITORING_STATE[room_id_str] = state\n    status = \"ON\" if state else \"OFF\"\n    print(f\"Monitoring for {room_id_str} is now {status}\")",
+        "detail": "server",
+        "documentation": {}
+    },
+    {
+        "label": "on_toggle_monitoring",
+        "kind": 2,
+        "importPath": "server",
+        "description": "server",
+        "peekOfCode": "def on_toggle_monitoring(data):\n    room_id_str = f\"room_{data['room_id']}\"\n    state = data['state'] \n    MONITORING_STATE[room_id_str] = state\n    status = \"ON\" if state else \"OFF\"\n    print(f\"Monitoring for {room_id_str} is now {status}\")\n    emit('monitoring_status', {'status': status}, to=room_id_str)\n# --- অথেন্টিকেশন ---\n@app.route('/login', methods=['GET', 'POST'])\ndef login():",
+        "detail": "server",
+        "documentation": {}
+    },
+    {
+        "label": "login",
+        "kind": 2,
+        "importPath": "server",
+        "description": "server",
+        "peekOfCode": "def login():\n    if request.method == 'POST':\n        username = request.form.get('username')\n        password = request.form.get('password')\n        users = load_data(USERS_FILE, [])\n        user_data = next((u for u in users if u['username'] == username), None)\n        if user_data and check_password_hash(user_data['password_hash'], password):\n            user = User(user_data['id'], user_data['username'], user_data['password_hash'])\n            login_user(user)\n            return redirect(url_for('admin_dashboard'))",
+        "detail": "server",
+        "documentation": {}
+    },
+    {
+        "label": "register",
+        "kind": 2,
+        "importPath": "server",
+        "description": "server",
+        "peekOfCode": "def register():\n    if request.method == 'POST':\n        username = request.form.get('username')\n        password = request.form.get('password')\n        users = load_data(USERS_FILE, [])\n        if any(u['username'] == username for u in users):\n            flash('Username exists', 'warning')\n        else:\n            new_user = {\"id\": str(len(users) + 1), \"username\": username, \"password_hash\": generate_password_hash(password)}\n            users.append(new_user)",
+        "detail": "server",
+        "documentation": {}
+    },
+    {
+        "label": "logout",
+        "kind": 2,
+        "importPath": "server",
+        "description": "server",
+        "peekOfCode": "def logout():\n    logout_user()\n    return redirect(url_for('login'))\n@app.route('/admin')\n@login_required\ndef admin_redirect():\n    return redirect(url_for('admin_dashboard'))\n# --- ড্যাশবোর্ড স্ট্যাটস ---\ndef get_dashboard_stats():\n    alerts = load_data(ALERTS_FILE, [])",
+        "detail": "server",
+        "documentation": {}
+    },
+    {
+        "label": "admin_redirect",
+        "kind": 2,
+        "importPath": "server",
+        "description": "server",
+        "peekOfCode": "def admin_redirect():\n    return redirect(url_for('admin_dashboard'))\n# --- ড্যাশবোর্ড স্ট্যাটস ---\ndef get_dashboard_stats():\n    alerts = load_data(ALERTS_FILE, [])\n    rooms = load_data(ROOMS_FILE, DEFAULT_ROOMS)\n    today_str = datetime.date.today().strftime(\"%Y-%m-%d\")\n    today_alerts = sum(1 for a in alerts if a['time'].startswith(today_str))\n    incident_types = {}\n    for a in alerts:",
+        "detail": "server",
+        "documentation": {}
+    },
+    {
+        "label": "get_dashboard_stats",
+        "kind": 2,
+        "importPath": "server",
+        "description": "server",
+        "peekOfCode": "def get_dashboard_stats():\n    alerts = load_data(ALERTS_FILE, [])\n    rooms = load_data(ROOMS_FILE, DEFAULT_ROOMS)\n    today_str = datetime.date.today().strftime(\"%Y-%m-%d\")\n    today_alerts = sum(1 for a in alerts if a['time'].startswith(today_str))\n    incident_types = {}\n    for a in alerts:\n        simple_type = a['type'].split(':')[0]\n        incident_types[simple_type] = incident_types.get(simple_type, 0) + 1\n    alerts_over_time = {\"Morning\": 0, \"Afternoon\": 0, \"Evening\": 0}",
+        "detail": "server",
+        "documentation": {}
+    },
+    {
+        "label": "admin_dashboard",
+        "kind": 2,
+        "importPath": "server",
+        "description": "server",
+        "peekOfCode": "def admin_dashboard():\n    stats, charts = get_dashboard_stats()\n    return render_template('admin_dashboard.html', stats=stats, charts=charts)\n# --- আপডেটেড: admin_review (রুমের নাম যোগ করা হয়েছে) ---\n@app.route('/admin/review')\n@login_required\ndef admin_review():\n    alerts = load_data(ALERTS_FILE, [])\n    rooms = load_data(ROOMS_FILE, DEFAULT_ROOMS)\n    # রুমের ID এবং নামের একটি ম্যাপ তৈরি করা",
+        "detail": "server",
+        "documentation": {}
+    },
+    {
+        "label": "admin_review",
+        "kind": 2,
+        "importPath": "server",
+        "description": "server",
+        "peekOfCode": "def admin_review():\n    alerts = load_data(ALERTS_FILE, [])\n    rooms = load_data(ROOMS_FILE, DEFAULT_ROOMS)\n    # রুমের ID এবং নামের একটি ম্যাপ তৈরি করা\n    room_name_map = {room['id']: room['name'] for room in rooms}\n    incident_type = request.args.get('incident_type')\n    sort_by = request.args.get('sort_by', 'newest')\n    processed_alerts = []\n    for alert in alerts:\n        # রুমের নামটি অ্যালার্ট অবজেক্টে যোগ করা",
+        "detail": "server",
+        "documentation": {}
+    },
+    {
+        "label": "admin_manage_centers",
+        "kind": 2,
+        "importPath": "server",
+        "description": "server",
+        "peekOfCode": "def admin_manage_centers():\n    centers = load_data(CENTERS_FILE, DEFAULT_CENTERS)\n    if request.method == 'POST':\n        name = request.form.get('center_name')\n        if name:\n            new_id = (max(c['id'] for c in centers) + 1) if centers else 1\n            centers.append({\"id\": new_id, \"name\": name})\n            save_data(CENTERS_FILE, centers)\n        return redirect(url_for('admin_manage_centers'))\n    return render_template('admin_centers.html', centers=centers)",
+        "detail": "server",
+        "documentation": {}
+    },
+    {
+        "label": "delete_center",
+        "kind": 2,
+        "importPath": "server",
+        "description": "server",
+        "peekOfCode": "def delete_center(id):\n    centers = [c for c in load_data(CENTERS_FILE, DEFAULT_CENTERS) if c['id'] != id]\n    save_data(CENTERS_FILE, centers)\n    rooms = [r for r in load_data(ROOMS_FILE, DEFAULT_ROOMS) if r['center_id'] != id]\n    save_data(ROOMS_FILE, rooms)\n    flash('Center and associated rooms deleted', 'success')\n    return redirect(url_for('admin_manage_centers'))\n@app.route('/admin/rooms', methods=['GET', 'POST'])\n@login_required\ndef admin_manage_rooms():",
+        "detail": "server",
+        "documentation": {}
+    },
+    {
+        "label": "admin_manage_rooms",
+        "kind": 2,
+        "importPath": "server",
+        "description": "server",
+        "peekOfCode": "def admin_manage_rooms():\n    rooms = load_data(ROOMS_FILE, DEFAULT_ROOMS)\n    centers = load_data(CENTERS_FILE, DEFAULT_CENTERS)\n    if request.method == 'POST':\n        name = request.form.get('room_name')\n        cid = int(request.form.get('center_id'))\n        if name:\n            new_id = (max(r['id'] for r in rooms) + 1) if rooms else 1\n            rooms.append({\"id\": new_id, \"name\": name, \"center_id\": cid})\n            save_data(ROOMS_FILE, rooms)",
+        "detail": "server",
+        "documentation": {}
+    },
+    {
+        "label": "delete_room",
+        "kind": 2,
+        "importPath": "server",
+        "description": "server",
+        "peekOfCode": "def delete_room(id):\n    rooms = [r for r in load_data(ROOMS_FILE, DEFAULT_ROOMS) if r['id'] != id]\n    save_data(ROOMS_FILE, rooms)\n    return redirect(url_for('admin_manage_rooms'))\n# --- মেইন অ্যালার্ট রিসিভার ---\n@app.route('/alert', methods=['POST'])\ndef receive_alert():\n    data = request.json\n    room_id = data.get('room_id', 'unknown_room')\n    room_id_str = f\"room_{room_id}\"",
+        "detail": "server",
+        "documentation": {}
+    },
+    {
+        "label": "receive_alert",
+        "kind": 2,
+        "importPath": "server",
+        "description": "server",
+        "peekOfCode": "def receive_alert():\n    data = request.json\n    room_id = data.get('room_id', 'unknown_room')\n    room_id_str = f\"room_{room_id}\"\n    is_monitoring_on = MONITORING_STATE.get(room_id_str, True)\n    if not is_monitoring_on:\n        print(f\"🚫 Alert Ignored: Monitoring is OFF for {room_id_str}\")\n        return jsonify({\"status\": \"monitoring_off\"}), 200\n    all_alerts = load_data(ALERTS_FILE, [])\n    alert_entry = {",
+        "detail": "server",
+        "documentation": {}
+    },
+    {
+        "label": "get_clip",
+        "kind": 2,
+        "importPath": "server",
+        "description": "server",
+        "peekOfCode": "def get_clip(filename):\n    return send_from_directory(app.config['UPLOAD_FOLDER'], filename)\nif __name__ == '__main__':\n    print(\"--- Starting Server (Python 3.10 + MediaPipe ready) ---\")\n    socketio.run(app, debug=True, allow_unsafe_werkzeug=True)",
+        "detail": "server",
+        "documentation": {}
+    },
+    {
+        "label": "app",
+        "kind": 5,
+        "importPath": "server",
+        "description": "server",
+        "peekOfCode": "app = Flask(__name__)\napp.config['SECRET_KEY'] = 'super_secret_key_for_security_v3'\napp.config['UPLOAD_FOLDER'] = 'video clips' \nlogin_manager = LoginManager()\nlogin_manager.init_app(app)\nlogin_manager.login_view = 'login'\nsocketio = SocketIO(app)\nif not os.path.exists(app.config['UPLOAD_FOLDER']):\n    os.makedirs(app.config['UPLOAD_FOLDER'])\n# --- ফাইল নাম ---",
+        "detail": "server",
+        "documentation": {}
+    },
+    {
+        "label": "app.config['SECRET_KEY']",
+        "kind": 5,
+        "importPath": "server",
+        "description": "server",
+        "peekOfCode": "app.config['SECRET_KEY'] = 'super_secret_key_for_security_v3'\napp.config['UPLOAD_FOLDER'] = 'video clips' \nlogin_manager = LoginManager()\nlogin_manager.init_app(app)\nlogin_manager.login_view = 'login'\nsocketio = SocketIO(app)\nif not os.path.exists(app.config['UPLOAD_FOLDER']):\n    os.makedirs(app.config['UPLOAD_FOLDER'])\n# --- ফাইল নাম ---\nALERTS_FILE = 'db_alerts.json'",
+        "detail": "server",
+        "documentation": {}
+    },
+    {
+        "label": "app.config['UPLOAD_FOLDER']",
+        "kind": 5,
+        "importPath": "server",
+        "description": "server",
+        "peekOfCode": "app.config['UPLOAD_FOLDER'] = 'video clips' \nlogin_manager = LoginManager()\nlogin_manager.init_app(app)\nlogin_manager.login_view = 'login'\nsocketio = SocketIO(app)\nif not os.path.exists(app.config['UPLOAD_FOLDER']):\n    os.makedirs(app.config['UPLOAD_FOLDER'])\n# --- ফাইল নাম ---\nALERTS_FILE = 'db_alerts.json'\nUSERS_FILE = 'db_users.json'",
+        "detail": "server",
+        "documentation": {}
+    },
+    {
+        "label": "login_manager",
+        "kind": 5,
+        "importPath": "server",
+        "description": "server",
+        "peekOfCode": "login_manager = LoginManager()\nlogin_manager.init_app(app)\nlogin_manager.login_view = 'login'\nsocketio = SocketIO(app)\nif not os.path.exists(app.config['UPLOAD_FOLDER']):\n    os.makedirs(app.config['UPLOAD_FOLDER'])\n# --- ফাইল নাম ---\nALERTS_FILE = 'db_alerts.json'\nUSERS_FILE = 'db_users.json'\nCENTERS_FILE = 'db_centers.json'",
+        "detail": "server",
+        "documentation": {}
+    },
+    {
+        "label": "login_manager.login_view",
+        "kind": 5,
+        "importPath": "server",
+        "description": "server",
+        "peekOfCode": "login_manager.login_view = 'login'\nsocketio = SocketIO(app)\nif not os.path.exists(app.config['UPLOAD_FOLDER']):\n    os.makedirs(app.config['UPLOAD_FOLDER'])\n# --- ফাইল নাম ---\nALERTS_FILE = 'db_alerts.json'\nUSERS_FILE = 'db_users.json'\nCENTERS_FILE = 'db_centers.json'\nROOMS_FILE = 'db_rooms.json'\n# --- ডিফল্ট ডেটা ---",
+        "detail": "server",
+        "documentation": {}
+    },
+    {
+        "label": "socketio",
+        "kind": 5,
+        "importPath": "server",
+        "description": "server",
+        "peekOfCode": "socketio = SocketIO(app)\nif not os.path.exists(app.config['UPLOAD_FOLDER']):\n    os.makedirs(app.config['UPLOAD_FOLDER'])\n# --- ফাইল নাম ---\nALERTS_FILE = 'db_alerts.json'\nUSERS_FILE = 'db_users.json'\nCENTERS_FILE = 'db_centers.json'\nROOMS_FILE = 'db_rooms.json'\n# --- ডিফল্ট ডেটা ---\nDEFAULT_CENTERS = [{\"id\": 1, \"name\": \"Main Campus\"}]",
+        "detail": "server",
+        "documentation": {}
+    },
+    {
+        "label": "ALERTS_FILE",
+        "kind": 5,
+        "importPath": "server",
+        "description": "server",
+        "peekOfCode": "ALERTS_FILE = 'db_alerts.json'\nUSERS_FILE = 'db_users.json'\nCENTERS_FILE = 'db_centers.json'\nROOMS_FILE = 'db_rooms.json'\n# --- ডিফল্ট ডেটা ---\nDEFAULT_CENTERS = [{\"id\": 1, \"name\": \"Main Campus\"}]\nDEFAULT_ROOMS = [{\"id\": 1, \"name\": \"Room 101\", \"center_id\": 1}]\n# --- মনিটরিং স্ট্যাটাস ---\nMONITORING_STATE = {}\n# --- ডেটা লোড/সেভ ফাংশন ---",
+        "detail": "server",
+        "documentation": {}
+    },
+    {
+        "label": "USERS_FILE",
+        "kind": 5,
+        "importPath": "server",
+        "description": "server",
+        "peekOfCode": "USERS_FILE = 'db_users.json'\nCENTERS_FILE = 'db_centers.json'\nROOMS_FILE = 'db_rooms.json'\n# --- ডিফল্ট ডেটা ---\nDEFAULT_CENTERS = [{\"id\": 1, \"name\": \"Main Campus\"}]\nDEFAULT_ROOMS = [{\"id\": 1, \"name\": \"Room 101\", \"center_id\": 1}]\n# --- মনিটরিং স্ট্যাটাস ---\nMONITORING_STATE = {}\n# --- ডেটা লোড/সেভ ফাংশন ---\ndef load_data(filename, default_data=None):",
+        "detail": "server",
+        "documentation": {}
+    },
+    {
+        "label": "CENTERS_FILE",
+        "kind": 5,
+        "importPath": "server",
+        "description": "server",
+        "peekOfCode": "CENTERS_FILE = 'db_centers.json'\nROOMS_FILE = 'db_rooms.json'\n# --- ডিফল্ট ডেটা ---\nDEFAULT_CENTERS = [{\"id\": 1, \"name\": \"Main Campus\"}]\nDEFAULT_ROOMS = [{\"id\": 1, \"name\": \"Room 101\", \"center_id\": 1}]\n# --- মনিটরিং স্ট্যাটাস ---\nMONITORING_STATE = {}\n# --- ডেটা লোড/সেভ ফাংশন ---\ndef load_data(filename, default_data=None):\n    if not os.path.exists(filename):",
+        "detail": "server",
+        "documentation": {}
+    },
+    {
+        "label": "ROOMS_FILE",
+        "kind": 5,
+        "importPath": "server",
+        "description": "server",
+        "peekOfCode": "ROOMS_FILE = 'db_rooms.json'\n# --- ডিফল্ট ডেটা ---\nDEFAULT_CENTERS = [{\"id\": 1, \"name\": \"Main Campus\"}]\nDEFAULT_ROOMS = [{\"id\": 1, \"name\": \"Room 101\", \"center_id\": 1}]\n# --- মনিটরিং স্ট্যাটাস ---\nMONITORING_STATE = {}\n# --- ডেটা লোড/সেভ ফাংশন ---\ndef load_data(filename, default_data=None):\n    if not os.path.exists(filename):\n        if default_data is None: default_data = []",
+        "detail": "server",
+        "documentation": {}
+    },
+    {
+        "label": "DEFAULT_CENTERS",
+        "kind": 5,
+        "importPath": "server",
+        "description": "server",
+        "peekOfCode": "DEFAULT_CENTERS = [{\"id\": 1, \"name\": \"Main Campus\"}]\nDEFAULT_ROOMS = [{\"id\": 1, \"name\": \"Room 101\", \"center_id\": 1}]\n# --- মনিটরিং স্ট্যাটাস ---\nMONITORING_STATE = {}\n# --- ডেটা লোড/সেভ ফাংশন ---\ndef load_data(filename, default_data=None):\n    if not os.path.exists(filename):\n        if default_data is None: default_data = []\n        save_data(filename, default_data)\n        return default_data",
+        "detail": "server",
+        "documentation": {}
+    },
+    {
+        "label": "DEFAULT_ROOMS",
+        "kind": 5,
+        "importPath": "server",
+        "description": "server",
+        "peekOfCode": "DEFAULT_ROOMS = [{\"id\": 1, \"name\": \"Room 101\", \"center_id\": 1}]\n# --- মনিটরিং স্ট্যাটাস ---\nMONITORING_STATE = {}\n# --- ডেটা লোড/সেভ ফাংশন ---\ndef load_data(filename, default_data=None):\n    if not os.path.exists(filename):\n        if default_data is None: default_data = []\n        save_data(filename, default_data)\n        return default_data\n    try:",
+        "detail": "server",
+        "documentation": {}
+    },
+    {
+        "label": "MONITORING_STATE",
+        "kind": 5,
+        "importPath": "server",
+        "description": "server",
+        "peekOfCode": "MONITORING_STATE = {}\n# --- ডেটা লোড/সেভ ফাংশন ---\ndef load_data(filename, default_data=None):\n    if not os.path.exists(filename):\n        if default_data is None: default_data = []\n        save_data(filename, default_data)\n        return default_data\n    try:\n        with open(filename, 'r', encoding='utf-8') as f:\n            content = f.read()",
+        "detail": "server",
+        "documentation": {}
+    },
+    {
+        "label": "users",
+        "kind": 5,
+        "importPath": "server",
+        "description": "server",
+        "peekOfCode": "users = load_data(USERS_FILE, [])\nif not any(u['username'] == 'admin' for u in users):\n    default_admin = {\"id\": \"1\", \"username\": \"admin\", \"password_hash\": generate_password_hash(\"password123\")}\n    users.append(default_admin)\n    save_data(USERS_FILE, users)\n# --- রুটস ---\n@app.route('/')\ndef invigilator_dashboard():\n    return render_template('dashboard.html')\n@app.route('/get_centers')",
+        "detail": "server",
+        "documentation": {}
+    }
+]
